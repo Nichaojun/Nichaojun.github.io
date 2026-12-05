@@ -1,0 +1,12 @@
+{
+  "id": "swiftvla",
+  "cover": "assets/covers/swiftvla-seedream-v2.webp",
+  "model": "doubao-seedream-5-5-261028",
+  "paper": "https://swiftvla.github.io/",
+  "content_reference": "assets/reference/swiftvla.png",
+  "style_reference": "assets/covers/gigaworldpolicy.webp",
+  "description": "Conceptual robot cloth-folding illustration, with temporal sketches and an auxiliary training-only geometry inset. Not an experimental result or architecture diagram.",
+  "watermark": true,
+  "selected_variant": "a",
+  "prompt_file": "assets/covers/prompts/swiftvla-redesign-a.md"
+}

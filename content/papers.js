@@ -325,7 +325,7 @@ window.PAPERS = [
     venue: "CVPR",
     categories: ["robotics", "world-models"],
     tags: ["CVPR'25", "VLA"],
-    cover: "assets/covers/swiftvla.webp",
+    cover: "assets/covers/swiftvla-seedream-v2.webp",
     reference: "assets/reference/swiftvla.png",
     blurb: "Efficient 4D spatiotemporal understanding for lightweight vision-language-action models on edge devices.",
     authors: "Chaojun Ni · Cheng Chen · Xiaofeng Wang · et al.",
