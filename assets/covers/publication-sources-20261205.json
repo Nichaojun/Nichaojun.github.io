@@ -1,0 +1,57 @@
+[
+  {
+    "id": "speedwam",
+    "cover": "assets/covers/speedwam-seedream.webp",
+    "paper": "https://arxiv.org/abs/2612.02078",
+    "source_figure": "https://arxiv.org/html/2612.02078v1/speedwam_intro.png",
+    "figure_label": "Figure 1",
+    "model": "doubao-seedream-5-5-261028",
+    "style_reference": "gigaworldpolicy.webp",
+    "prompt_file": "assets/covers/prompts/seedream-paper-covers-20261205.md",
+    "watermark": true
+  },
+  {
+    "id": "gigaworld-policy-06",
+    "cover": "assets/covers/gigaworld-policy-06-seedream.webp",
+    "paper": "https://arxiv.org/abs/2611.40739",
+    "source_figure": "https://arxiv.org/html/2611.40739v1/method.png",
+    "figure_label": "Figure 2",
+    "model": "doubao-seedream-5-5-261028",
+    "style_reference": "gigaworldpolicy.webp",
+    "prompt_file": "assets/covers/prompts/seedream-paper-covers-20261205.md",
+    "watermark": true
+  },
+  {
+    "id": "drivedreamer-rsi",
+    "cover": "assets/covers/drivedreamer-rsi-seedream.webp",
+    "paper": "https://arxiv.org/abs/2611.30671",
+    "source_figure": "https://arxiv.org/html/2611.30671v2/drivedreamer_rsi_teaser.png",
+    "figure_label": "Figure 1",
+    "model": "doubao-seedream-5-5-261028",
+    "style_reference": "drivedreamer4d.webp",
+    "prompt_file": "assets/covers/prompts/seedream-paper-covers-20261205.md",
+    "watermark": true
+  },
+  {
+    "id": "recondreamer-sharp",
+    "cover": "assets/covers/recondreamer-sharp-seedream.webp",
+    "paper": "https://arxiv.org/abs/2611.04173",
+    "source_figure": "https://arxiv.org/html/2611.04173v1/Teaser.png",
+    "figure_label": "Figure 1",
+    "model": "doubao-seedream-5-5-261028",
+    "style_reference": "recondreamerplus.webp",
+    "prompt_file": "assets/covers/prompts/seedream-paper-covers-20261205.md",
+    "watermark": true
+  },
+  {
+    "id": "gigaworld-policy-05",
+    "cover": "assets/covers/gigaworld-policy-05-seedream.webp",
+    "paper": "https://arxiv.org/abs/2607.13960",
+    "source_figure": "https://arxiv.org/html/2607.13960v3/framework.png",
+    "figure_label": "Figure 2",
+    "model": "doubao-seedream-5-5-261028",
+    "style_reference": "gigaworldpolicy.webp",
+    "prompt_file": "assets/covers/prompts/seedream-paper-covers-20261205.md",
+    "watermark": true
+  }
+]

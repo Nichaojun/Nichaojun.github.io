@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+*.log
+assets/reference/
+assets/covers/generated/
+assets/covers/source/
+assets/covers/prompts/
+assets/covers/*.png
+assets/covers/*.jpg
